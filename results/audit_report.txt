@@ -1,0 +1,22 @@
+## 1. Class balance
+label  NORMAL  PNEUMONIA   All
+split                         
+test      234        390   624
+train    1214       3494  4708
+val       135        389   524
+All      1583       4273  5856
+
+Train is 74% PNEUMONIA -> a model that always says 'pneumonia' gets 74% accuracy. Accuracy alone is misleading; use sensitivity, specificity and AUC.
+
+## 2. exact duplicates (exact = identical pixels; near- = same 16x16 average hash)
+images in a duplicate group: 56 | groups spanning >1 split: 8 | groups with conflicting labels: 0
+
+## 2. near-duplicates (exact = identical pixels; near- = same 16x16 average hash)
+images in a duplicate group: 56 | groups spanning >1 split: 8 | groups with conflicting labels: 0
+
+## 3. Image statistics by class (possible shortcuts)
+          brightness        contrast        border_brightness       
+                mean    std     mean    std              mean    std
+label                                                               
+NORMAL         0.549  0.056    0.186  0.033             0.500  0.092
+PNEUMONIA      0.578  0.083    0.142  0.033             0.538  0.099

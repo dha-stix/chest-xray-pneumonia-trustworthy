@@ -1,0 +1,10 @@
+# Exact versions used to produce the results (Python 3.12, macOS / Apple M1)
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+torch==2.16.0
+torchvision==0.29.2
+grad-cam==1.5.7
